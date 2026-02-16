@@ -1,0 +1,1 @@
+https://codefresh.io/learn/jenkins/6-step-jenkins-tutorial-for-beginners/
