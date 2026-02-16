@@ -1,0 +1,1 @@
+https://kodekloud.com/blog/kubernetes-tutorial-for-beginners-2025/
